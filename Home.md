@@ -20,7 +20,7 @@ This wiki will link to resources available in the lessons repo as well as contai
 | Shared Dreaming | CRYPTO | 100 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/crypto/SharedDreaming) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Shared-Dreaming) |
 | Crypto Training Minis | CRYPTO WORLD | 10/15/25 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/crypto_training) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Crypto-Training) |
 | Rite of Passage | CRYPTO WORLD | 100 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/crypto_training) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Rite-of-Passage) |
-| Easy as Pie | CRYPTO WORLD | 200 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/crypto_training) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Easy-as-Pie) |
+| Easy as PI | CRYPTO WORLD | 200 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/crypto_training) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Easy-as-PI) |
 | Granular Data | MISC | 100 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/misc/ImgMetadataChal) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Granular-Data) |
 | Echoes of Reality | MISC | 100 | [Challenge](https://github.com/b01lers/bootcamp-2020/tree/master/misc/NeedleInAHayStack) | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Echoes-of-Reality) |
 | Needle in a Haystack | MISC | 100 | [Challenge]() | [Writeup](https://github.com/b01lers/bootcamp-2020/wiki/Needle-In-A-Haystack) |
