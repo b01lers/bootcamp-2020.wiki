@@ -221,7 +221,7 @@ the highest bit of x, i.e., x = x0 + y, and you know y, then
 
 so you get back the same equation for a smaller x0 with same a,b, but different c (note 2*x0*y = 0).
 
-First the highest bit in x (this is guaranteed to be bounded because eventually a*x^2 beats all other 
+First find the highest bit in x (this is guaranteed to be bounded because eventually a*x^2 beats all other 
 terms, also note that there is no carry in the math here, GF(2) works like xor, so this has a definite 
 answer independently of the lower bits in a,b,c,x), then check whether the eqn is satisfied with that 
 highest bit being 0 or 1, if only one option works, subtract the y term off and repeat until you got 
