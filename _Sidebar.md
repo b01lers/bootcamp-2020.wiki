@@ -25,7 +25,7 @@ Crypto
 Crypto World
 - [Crypto Training Minis](https://github.com/b01lers/bootcamp-2020/wiki/Crypto-Training)
 - [Rite of Passage](https://github.com/b01lers/bootcamp-2020/wiki/Rite-of-Passage)
-- [Easy as Pie](https://github.com/b01lers/bootcamp-2020/wiki/Easy-as-Pie)
+- [Easy as PI](https://github.com/b01lers/bootcamp-2020/wiki/Easy-as-PI)
 ***
 
 Pwning
