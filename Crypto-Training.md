@@ -192,6 +192,8 @@ LVL3: 6523399189690767 (keys 7312010, 11692107)
 prob 12: Cornacchia's algorithm - use sage, implement the alg on Wikipedia (needs factoring of b first)
 -------
 
+https://en.wikipedia.org/wiki/Cornacchia%27s_algorithm
+
 For the necessary square root r0 use sage's square_root_mod_prime.
 
 LVL3: you need to construct all possible r0 values - there are 2^n options generate by what sign you pick
