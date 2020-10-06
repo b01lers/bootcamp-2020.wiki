@@ -1,13 +1,27 @@
 ```
-# this is the map
+# this is the map, in terms of linear coordinate:
+
+         N
+
+     0| 1| 2| 3
+    -----------
+     4| 5| 6| 7              3: starting area
+ W  -----------  E           5: wizard lab
+     8| 9|10|11              9: wizard's tower
+    -----------
+    12|13|14|15
+
+         S
+
+# and this is the map in terms of challenge indices (see Problem.py) and mini labels
 
              N
   
    5(K)| 3(I)| 1(B)| 0
    ----------------------
-   6(D)|  14 | 4(F)| 2(G)                  0: starting area
- W ----------------------  E              14: wizard's lab
-   7(C)|   9 |11(L)|10(H)                  9: wizard tower
+   6(D)|  14 | 4(F)| 2(G)               prob  0: starting area
+ W ----------------------  E            prob 14: wizard's lab
+   7(C)|   9 |11(L)|10(H)               prob  9: wizard tower
    ----------------------
    8(A)|   - |12(J)|13(E)
        
@@ -104,7 +118,7 @@ prob 7:  roots mod p  - use: sage's square_root_mod_prime
        Each sqrt gives 2 numbers (Q or -Q), the cube root 3 (to get all 3 you need cube roots of unity), 
        so you get 6 answers, then pick smallest. Cube roots of unity can be generated stochastically
        by taking a^[(p-1)/3] mod p for random a. The reason you get 6 answers and not 2*2*3=12 is that
-       (p-1) is not divisible by 4 (so after undoing the two square roots you still have only 2 possible
+       (p-1) is not divisible by 4 (so after doing the two square roots you still have only 2 possible
        values for x^3, not four).
 
 LVL1: 31 or 66
@@ -130,8 +144,8 @@ the values of x, y, z from the first three components of the LLL results (which 
 (x, y, z, something) ).
 
 
-LVL1: (-13, 6, 7) or (-8, 23, -23) or -1 times these
-LVL2: (144168, -59243, -222326) or (-128203, 277543, -138757) or -1 times these
+LVL1: (-13, 6, 7) or (-8, 23, -23), or any linear combination of these (the limit was 30)
+LVL2: (144168, -59243, -222326) or (-128203, 277543, -138757), or any linear combination (the limit was 10^6)
 LVL3: [46055792207031492585236658546307916091, 135029002737367008698739296443923408615, -211401559242938519900587929871669033253, 143756772417090339210360644246443259238, -30204570393449551872754737407297785954]
       or -1 times this
 
