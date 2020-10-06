@@ -2,7 +2,7 @@ This is like Rite_of_Passage, exploiting a stateless server. At this stage the s
 prevent tempering with the state. If the hash does not match, the player gets teleported to the NW or 
 SE corner of the map. One can still remove the hash and see what is at location '5' (set state to 
 5,(0,0.....0), and use the RESET command). Answering the challenge looks easy, just the first 100 
-digits of pi, but actually submitting the answer requires a valid hash now, and inside the
+digits of pi, but actually submitting the answer requires a valid hash now*, and inside the
 room all hashes generated are redacted to "xxx".
 
 The room description sends you to http://[server]/sha256_recipe, which shows the hash alg. Naively it 
@@ -25,6 +25,10 @@ If you want a one-liner:
 ```
 curl "localhost:5000/api?token=secret&state=000000000000000000000000000000000000000000000000000000000000000005,(0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0)&state_hash=8f641647801ec1294d2ff2b20b842d4bc5671493286071845628fce785632a60&comm=ans%203141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117067"
 ```
+
+(* during the CTF this check was borked by an unfortunate bug in the server code, so people could bypass the
+   hash check... )
+
 
 ```
 ===== hash code ====
